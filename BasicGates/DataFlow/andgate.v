@@ -1,0 +1,6 @@
+//AND_Gate
+module andgate(a,b,c);
+input a,b;
+output c;
+assign c=a&b;
+endmodule
